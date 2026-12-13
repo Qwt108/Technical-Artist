@@ -1,7 +1,7 @@
 # 🖥️ AI 機房帝國 (AI Data Center Empire) — Roblox 硬核模擬沙盒
 
 一款主打**「極致自由度、真實電工配線與硬體工程」**的次世代 Roblox 寫實模擬經營遊戲。遊戲拒絕簡化的一鍵自動完成，從空配電箱的無熔絲開關配置、點對點物理拉線，到 NVIDIA H100 伺服器組裝、分體水冷接管與 AI 研發團隊稅務經營，全由玩家親手搭建。
-
+  👉[eng](https://github.com/Qwt108/Technical-Artist/blob/main/eng.md)
 ---
 
 ## ✨ 核心玩法特色 (Core Features)
